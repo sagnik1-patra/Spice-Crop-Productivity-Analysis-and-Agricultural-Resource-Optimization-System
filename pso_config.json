@@ -1,0 +1,269 @@
+{
+    "project": {
+        "name": "Spice Crop Productivity Analysis and Agricultural Resource Optimization System",
+        "version": "1.0.0",
+        "algorithm": "Particle Swarm Optimization",
+        "task": "Regression"
+    },
+    "dataset": {
+        "path": "C:\\Users\\sagni\\Downloads\\Spice Crop Productivity Analysis and Agricultural Resource Optimization System\\District_Wise_Area_Production_Yield_Value_Spice_Crops.csv",
+        "total_records": 30,
+        "training_records": 24,
+        "testing_records": 6,
+        "features": [
+            "Cultivation_Area",
+            "Log_Area"
+        ],
+        "target": "Production"
+    },
+    "pso_configuration": {
+        "particles": 12,
+        "iterations": 15,
+        "inertia_max": 0.9,
+        "inertia_min": 0.4,
+        "cognitive_coefficient": 1.5,
+        "social_coefficient": 1.5,
+        "velocity_limit": 0.2,
+        "fitness_function": "Mean CV RMSE",
+        "cross_validation_folds": 5,
+        "random_seed": 42
+    },
+    "ann_pso_configuration": {
+        "particles": 6,
+        "iterations": 6,
+        "fitness_function": "Validation RMSE",
+        "maximum_epochs": 60,
+        "batch_size": 4,
+        "completed_epochs": 15
+    },
+    "best_model": "Ridge Regression",
+    "best_parameters": {
+        "Ridge Regression": {
+            "alpha": 6.567576319997855
+        },
+        "Random Forest": {
+            "n_estimators": 94,
+            "max_depth": 8,
+            "min_samples_leaf": 5,
+            "random_state": 42,
+            "n_jobs": -1
+        },
+        "Gradient Boosting": {
+            "n_estimators": 116,
+            "learning_rate": 0.012403919771937876,
+            "max_depth": 4,
+            "min_samples_leaf": 5,
+            "random_state": 42
+        },
+        "Support Vector Regression": {
+            "C": 81922.48783938559,
+            "epsilon": 0.06365672339877881,
+            "gamma": 0.03985650445411424,
+            "kernel": "rbf"
+        },
+        "Artificial Neural Network": {
+            "neurons_1": 6,
+            "neurons_2": 16,
+            "learning_rate": 0.008648570301890974,
+            "regularization": 0.0007923376507375852
+        }
+    },
+    "evaluation_results": {
+        "Ridge Regression": {
+            "MAE": 28367.38971930042,
+            "MSE": 1631830499.179945,
+            "RMSE": 40395.9218137171,
+            "R2_Score": -1.3359990420394054,
+            "MAPE": 67.54120643782878,
+            "CV_RMSE": 32743.093886279745
+        },
+        "Random Forest": {
+            "MAE": 27064.216714819864,
+            "MSE": 1272599264.5316858,
+            "RMSE": 35673.50928254306,
+            "R2_Score": -0.8217521147815332,
+            "MAPE": 68.22908672383484,
+            "CV_RMSE": 34447.45734892813
+        },
+        "Gradient Boosting": {
+            "MAE": 23040.427600942392,
+            "MSE": 1079983997.033416,
+            "RMSE": 32863.10997202511,
+            "R2_Score": -0.5460193836037313,
+            "MAPE": 53.32087313061983,
+            "CV_RMSE": 37954.752365720626
+        },
+        "Support Vector Regression": {
+            "MAE": 28670.06687819673,
+            "MSE": 1806044711.942605,
+            "RMSE": 42497.58477775655,
+            "R2_Score": -1.5853902835487026,
+            "MAPE": 65.37927106023781,
+            "CV_RMSE": 36261.752330088384
+        },
+        "Artificial Neural Network": {
+            "MAE": 33123.068057749995,
+            "MSE": 1900634209.6809034,
+            "RMSE": 43596.26371239746,
+            "R2_Score": -1.7207971019742039,
+            "MAPE": 90.66385283280395,
+            "Validation_RMSE": 40627.93004676445
+        }
+    },
+    "baseline_results": {
+        "Ridge Regression": {
+            "MAE": 30777.58443904726,
+            "MSE": 1922698353.3659124,
+            "RMSE": 43848.58439409319,
+            "R2_Score": -1.7523823790832558,
+            "MAPE": 76.54217465552992
+        },
+        "Random Forest": {
+            "MAE": 31008.76662262602,
+            "MSE": 1637953863.8177567,
+            "RMSE": 40471.64271212322,
+            "R2_Score": -1.3447647649102392,
+            "MAPE": 80.62345853943117
+        },
+        "Gradient Boosting": {
+            "MAE": 31907.392871961652,
+            "MSE": 1792671995.3884523,
+            "RMSE": 42339.95743253,
+            "R2_Score": -1.56624696377642,
+            "MAPE": 76.53889091222233
+        },
+        "Support Vector Regression": {
+            "MAE": 16632.51185090653,
+            "MSE": 944171936.5585176,
+            "RMSE": 30727.380893244343,
+            "R2_Score": -0.35160161574965976,
+            "MAPE": 32.01524753136392
+        }
+    },
+    "convergence_history": {
+        "Ridge Regression": [
+            32750.91692432537,
+            32743.780439119582,
+            32743.780439119582,
+            32743.65892584034,
+            32743.65892584034,
+            32743.65892584034,
+            32743.65892584034,
+            32743.65892584034,
+            32743.65892584034,
+            32743.65892584034,
+            32743.093886279745,
+            32743.093886279745,
+            32743.093886279745,
+            32743.093886279745,
+            32743.093886279745
+        ],
+        "Random Forest": [
+            34746.0140878879,
+            34746.0140878879,
+            34458.13432854511,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813
+        ],
+        "Gradient Boosting": [
+            41064.22890043874,
+            41064.22890043874,
+            38590.85589379155,
+            38242.38601814055,
+            38006.651977530026,
+            38006.651977530026,
+            38006.651977530026,
+            37981.02332380515,
+            37981.02332380515,
+            37956.95204413203,
+            37956.95204413203,
+            37956.95204413203,
+            37956.95204413203,
+            37954.831074615824,
+            37954.752365720626
+        ],
+        "Support Vector Regression": [
+            40403.723663135046,
+            37341.31321754201,
+            36327.55213948841,
+            36327.55213948841,
+            36325.74144829712,
+            36325.74144829712,
+            36325.74144829712,
+            36281.08908061928,
+            36281.08908061928,
+            36281.08908061928,
+            36273.15013517697,
+            36273.15013517697,
+            36273.15013517697,
+            36273.15013517697,
+            36261.752330088384
+        ],
+        "Artificial Neural Network": [
+            43533.72558392615,
+            43533.72558392615,
+            41200.67921676596,
+            41200.67921676596,
+            41200.67921676596,
+            40627.93004676445
+        ]
+    },
+    "limitations": [
+        "Small district-level dataset",
+        "No historical time-series information",
+        "No weather or soil variables",
+        "Yield excluded to prevent target leakage",
+        "Resource optimization is a simulation"
+    ],
+    "generated_files": [
+        "pso_model.h5",
+        "pso_model.pkl",
+        "pso_config.yaml",
+        "pso_config.json",
+        "pso_results.csv",
+        "pso_accuracy_graph.png",
+        "pso_heatmap.png",
+        "pso_comparison.csv",
+        "pso_comparison_graph.png",
+        "pso_results_graph.png",
+        "pso_predictions.csv",
+        "pso_prediction_graph.png",
+        "pso_actual_vs_predicted_graph.png",
+        "pso_convergence.csv",
+        "pso_convergence_graph.png",
+        "pso_training_loss_graph.png",
+        "pso_residual_graph.png",
+        "pso_district_ranking.csv",
+        "pso_district_ranking_graph.png",
+        "pso_area_production_graph.png",
+        "pso_resource_optimization.csv",
+        "pso_resource_optimization_graph.png",
+        "pso_resource_convergence.csv",
+        "pso_resource_convergence_graph.png",
+        "pso_production_improvement_graph.png",
+        "pso_resource_summary.csv"
+    ],
+    "resource_optimization": {
+        "algorithm": "Particle Swarm Optimization",
+        "particles": 30,
+        "iterations": 50,
+        "maximum_area_change_percentage": 20,
+        "total_original_area": 332205.249618,
+        "total_optimized_area": 332205.249618,
+        "original_production": 1087828.781096,
+        "simulated_optimized_production": 1220685.4275048678,
+        "simulated_improvement_percentage": 12.21301078971391,
+        "assumption": "Observed district yields remain constant",
+        "interpretation": "Retrospective agricultural simulation"
+    }
+}

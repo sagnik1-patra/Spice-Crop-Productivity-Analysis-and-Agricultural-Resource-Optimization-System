@@ -1,0 +1,119 @@
+{
+    "project": {
+        "name": "Spice Crop Productivity Analysis and Agricultural Resource Optimization System",
+        "version": "1.0.0",
+        "domain": "Agricultural Analytics",
+        "task": "Regression",
+        "description": "District-wise spice crop production prediction using machine learning and artificial neural networks."
+    },
+    "dataset": {
+        "path": "C:\\Users\\sagni\\Downloads\\Spice Crop Productivity Analysis and Agricultural Resource Optimization System\\District_Wise_Area_Production_Yield_Value_Spice_Crops.csv",
+        "total_records": 30,
+        "training_records": 24,
+        "testing_records": 6,
+        "feature_columns": [
+            "Cultivation_Area",
+            "Log_Area"
+        ],
+        "target_column": "Production",
+        "excluded_features": [
+            "Serial_Number",
+            "District",
+            "Yield",
+            "Economic_Value",
+            "Calculated_Yield"
+        ],
+        "feature_engineering": {
+            "Log_Area": "log1p(Cultivation_Area)"
+        }
+    },
+    "training": {
+        "random_state": 42,
+        "test_size": 0.2,
+        "cross_validation_folds": 5,
+        "selection_metric": "Mean_CV_RMSE",
+        "best_ml_model": "Linear Regression"
+    },
+    "machine_learning_models": [
+        "Linear Regression",
+        "Random Forest",
+        "Gradient Boosting",
+        "Support Vector Regression"
+    ],
+    "ann_configuration": {
+        "input_features": 2,
+        "hidden_layers": [
+            16,
+            8,
+            4
+        ],
+        "activation": "relu",
+        "output_activation": "linear",
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "loss_function": "mean_squared_error",
+        "maximum_epochs": 300,
+        "completed_epochs": 82,
+        "batch_size": 4,
+        "early_stopping_patience": 30,
+        "feature_scaling": "StandardScaler",
+        "target_scaling": "StandardScaler"
+    },
+    "evaluation_metrics": {
+        "Linear Regression": {
+            "MAE": 31333.67163747823,
+            "MSE": 1993605110.3711138,
+            "RMSE": 44649.80526688906,
+            "R2_Score": -1.853886865316054,
+            "MAPE": 78.76262015521392,
+            "Mean_CV_RMSE": 33445.39884958624,
+            "Std_CV_RMSE": 11122.769118036338
+        },
+        "Random Forest": {
+            "MAE": 31314.155075641527,
+            "MSE": 1631026782.9937031,
+            "RMSE": 40385.97260180449,
+            "R2_Score": -1.3348485057293682,
+            "MAPE": 82.775612240067,
+            "Mean_CV_RMSE": 39921.79439078104,
+            "Std_CV_RMSE": 19057.9730938893
+        },
+        "Gradient Boosting": {
+            "MAE": 31907.392871961652,
+            "MSE": 1792671995.3884523,
+            "RMSE": 42339.95743253,
+            "R2_Score": -1.56624696377642,
+            "MAPE": 76.53889091222233,
+            "Mean_CV_RMSE": 44506.45096518056,
+            "Std_CV_RMSE": 25661.94087246508
+        },
+        "Support Vector Regression": {
+            "MAE": 16632.51185090653,
+            "MSE": 944171936.5585176,
+            "RMSE": 30727.380893244343,
+            "R2_Score": -0.35160161574965976,
+            "MAPE": 32.01524753136392,
+            "Mean_CV_RMSE": 42674.58107288157,
+            "Std_CV_RMSE": 13061.249644356276
+        },
+        "Artificial Neural Network": {
+            "MAE": 31389.421508916665,
+            "MSE": 1759664669.2468674,
+            "RMSE": 41948.357169820934,
+            "R2_Score": -1.5189962951035572,
+            "MAPE": 102.88838122210858
+        }
+    },
+    "output_files": {
+        "h5_model": "C:\\Users\\sagni\\Downloads\\Spice Crop Productivity Analysis and Agricultural Resource Optimization System\\model.h5",
+        "pkl_model": "C:\\Users\\sagni\\Downloads\\Spice Crop Productivity Analysis and Agricultural Resource Optimization System\\model.pkl",
+        "yaml_config": "C:\\Users\\sagni\\Downloads\\Spice Crop Productivity Analysis and Agricultural Resource Optimization System\\config.yaml",
+        "json_config": "C:\\Users\\sagni\\Downloads\\Spice Crop Productivity Analysis and Agricultural Resource Optimization System\\config.json"
+    },
+    "limitations": [
+        "Small district-level dataset.",
+        "No historical time-series information.",
+        "Yield and economic value excluded to reduce target leakage.",
+        "Predictions represent statistical estimates rather than verified agricultural forecasts."
+    ]
+}

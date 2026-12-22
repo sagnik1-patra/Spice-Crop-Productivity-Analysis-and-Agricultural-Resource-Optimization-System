@@ -1,0 +1,67 @@
+Model,Generation,Best_Fitness_RMSE,Fitness_Type
+Ridge Regression,1,32750.91692432537,Cross-Validation RMSE
+Ridge Regression,2,32743.641221879436,Cross-Validation RMSE
+Ridge Regression,3,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,4,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,5,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,6,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,7,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,8,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,9,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,10,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,11,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,12,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,13,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,14,32743.158880222996,Cross-Validation RMSE
+Ridge Regression,15,32743.158880222996,Cross-Validation RMSE
+Random Forest,1,34544.11300714477,Cross-Validation RMSE
+Random Forest,2,34458.1343285451,Cross-Validation RMSE
+Random Forest,3,34447.45734892814,Cross-Validation RMSE
+Random Forest,4,34447.45734892814,Cross-Validation RMSE
+Random Forest,5,34447.45734892813,Cross-Validation RMSE
+Random Forest,6,34447.45734892813,Cross-Validation RMSE
+Random Forest,7,34447.45734892813,Cross-Validation RMSE
+Random Forest,8,34447.45734892813,Cross-Validation RMSE
+Random Forest,9,34447.45734892813,Cross-Validation RMSE
+Random Forest,10,34447.45734892813,Cross-Validation RMSE
+Random Forest,11,34447.45734892813,Cross-Validation RMSE
+Random Forest,12,34447.45734892813,Cross-Validation RMSE
+Random Forest,13,34447.45734892813,Cross-Validation RMSE
+Random Forest,14,34447.45734892813,Cross-Validation RMSE
+Random Forest,15,34447.45734892813,Cross-Validation RMSE
+Gradient Boosting,1,39778.11583723343,Cross-Validation RMSE
+Gradient Boosting,2,38028.98908308937,Cross-Validation RMSE
+Gradient Boosting,3,37964.26022815544,Cross-Validation RMSE
+Gradient Boosting,4,37964.26022815544,Cross-Validation RMSE
+Gradient Boosting,5,37964.26022815544,Cross-Validation RMSE
+Gradient Boosting,6,37954.47584719148,Cross-Validation RMSE
+Gradient Boosting,7,37935.57282405614,Cross-Validation RMSE
+Gradient Boosting,8,37935.57282405614,Cross-Validation RMSE
+Gradient Boosting,9,37935.57282405614,Cross-Validation RMSE
+Gradient Boosting,10,37935.57282405614,Cross-Validation RMSE
+Gradient Boosting,11,37935.57282405614,Cross-Validation RMSE
+Gradient Boosting,12,37918.69399832809,Cross-Validation RMSE
+Gradient Boosting,13,37918.69399832809,Cross-Validation RMSE
+Gradient Boosting,14,37918.69399832809,Cross-Validation RMSE
+Gradient Boosting,15,37918.69399832809,Cross-Validation RMSE
+Support Vector Regression,1,38643.91179487251,Cross-Validation RMSE
+Support Vector Regression,2,37574.04044233508,Cross-Validation RMSE
+Support Vector Regression,3,36300.93610164109,Cross-Validation RMSE
+Support Vector Regression,4,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,5,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,6,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,7,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,8,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,9,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,10,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,11,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,12,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,13,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,14,36258.02735599711,Cross-Validation RMSE
+Support Vector Regression,15,36258.02735599711,Cross-Validation RMSE
+Artificial Neural Network,1,42755.99566907879,Validation RMSE
+Artificial Neural Network,2,42755.99566907879,Validation RMSE
+Artificial Neural Network,3,42755.99566907879,Validation RMSE
+Artificial Neural Network,4,42755.99566907879,Validation RMSE
+Artificial Neural Network,5,42755.99566907879,Validation RMSE
+Artificial Neural Network,6,42755.99566907879,Validation RMSE

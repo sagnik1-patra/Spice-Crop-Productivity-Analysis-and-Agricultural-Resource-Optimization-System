@@ -1,0 +1,265 @@
+{
+    "project": {
+        "name": "Spice Crop Productivity Analysis and Agricultural Resource Optimization System",
+        "version": "1.0.0",
+        "algorithm": "Artificial Immune System",
+        "optimization_method": "Clonal Selection",
+        "task": "Regression"
+    },
+    "dataset": {
+        "path": "C:\\Users\\sagni\\Downloads\\Spice Crop Productivity Analysis and Agricultural Resource Optimization System\\District_Wise_Area_Production_Yield_Value_Spice_Crops.csv",
+        "total_records": 30,
+        "training_records": 24,
+        "testing_records": 6,
+        "features": [
+            "Cultivation_Area",
+            "Log_Area"
+        ],
+        "target": "Production"
+    },
+    "ais_configuration": {
+        "population_size": 12,
+        "generations": 15,
+        "selected_antibodies": 4,
+        "clones_per_antibody": 4,
+        "mutation_rate": 0.2,
+        "random_replacement": 2,
+        "fitness_function": "Mean CV RMSE",
+        "random_seed": 42
+    },
+    "ann_ais_configuration": {
+        "population_size": 6,
+        "generations": 6,
+        "fitness_function": "Validation RMSE",
+        "maximum_epochs": 60,
+        "batch_size": 4
+    },
+    "best_model": "Ridge Regression",
+    "best_parameters": {
+        "Ridge Regression": {
+            "alpha": 6.690609107521537
+        },
+        "Random Forest": {
+            "n_estimators": 94,
+            "max_depth": 6,
+            "min_samples_leaf": 5,
+            "random_state": 42,
+            "n_jobs": -1
+        },
+        "Gradient Boosting": {
+            "n_estimators": 32,
+            "learning_rate": 0.0454294014853486,
+            "max_depth": 1,
+            "min_samples_leaf": 5,
+            "random_state": 42
+        },
+        "Support Vector Regression": {
+            "C": 100000.0,
+            "epsilon": 0.031148685869837205,
+            "gamma": 0.03470039679505401,
+            "kernel": "rbf"
+        },
+        "Artificial Neural Network": {
+            "neurons_1": 23,
+            "neurons_2": 6,
+            "learning_rate": 0.009195759592460957,
+            "regularization": 0.004927764566755206
+        }
+    },
+    "evaluation_results": {
+        "Ridge Regression": {
+            "MAE": 28337.718132656406,
+            "MSE": 1626674986.5996761,
+            "RMSE": 40332.059042400455,
+            "R2_Score": -1.3286188193662891,
+            "MAPE": 67.53780388348041,
+            "CV_RMSE": 32743.158880222996
+        },
+        "Random Forest": {
+            "MAE": 27064.216714819875,
+            "MSE": 1272599264.531686,
+            "RMSE": 35673.50928254306,
+            "R2_Score": -0.8217521147815339,
+            "MAPE": 68.22908672383487,
+            "CV_RMSE": 34447.45734892813
+        },
+        "Gradient Boosting": {
+            "MAE": 27560.60668362769,
+            "MSE": 1339962473.4131095,
+            "RMSE": 36605.49785774139,
+            "R2_Score": -0.9181839387330928,
+            "MAPE": 69.03531974949864,
+            "CV_RMSE": 37918.69399832809
+        },
+        "Support Vector Regression": {
+            "MAE": 28872.804863631336,
+            "MSE": 1835426794.7423522,
+            "RMSE": 42841.88131656163,
+            "R2_Score": -1.6274513415494107,
+            "MAPE": 65.74516529145538,
+            "CV_RMSE": 36258.02735599711
+        },
+        "Artificial Neural Network": {
+            "MAE": 35081.597354624995,
+            "MSE": 2026453164.8381891,
+            "RMSE": 45016.14338032734,
+            "R2_Score": -1.9009095332993446,
+            "MAPE": 98.09233811406745,
+            "Validation_RMSE": 42755.99566907879
+        }
+    },
+    "baseline_results": {
+        "Ridge Regression": {
+            "MAE": 30777.58443904726,
+            "MSE": 1922698353.3659124,
+            "RMSE": 43848.58439409319,
+            "R2_Score": -1.7523823790832558,
+            "MAPE": 76.54217465552992
+        },
+        "Random Forest": {
+            "MAE": 31008.76662262603,
+            "MSE": 1637953863.8177574,
+            "RMSE": 40471.642712123234,
+            "R2_Score": -1.34476476491024,
+            "MAPE": 80.6234585394312
+        },
+        "Gradient Boosting": {
+            "MAE": 31907.392871961652,
+            "MSE": 1792671995.3884523,
+            "RMSE": 42339.95743253,
+            "R2_Score": -1.56624696377642,
+            "MAPE": 76.53889091222233
+        },
+        "Support Vector Regression": {
+            "MAE": 16632.51185090653,
+            "MSE": 944171936.5585176,
+            "RMSE": 30727.380893244343,
+            "R2_Score": -0.35160161574965976,
+            "MAPE": 32.01524753136392
+        }
+    },
+    "convergence_history": {
+        "Ridge Regression": [
+            32750.91692432537,
+            32743.641221879436,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996,
+            32743.158880222996
+        ],
+        "Random Forest": [
+            34544.11300714477,
+            34458.1343285451,
+            34447.45734892814,
+            34447.45734892814,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813,
+            34447.45734892813
+        ],
+        "Gradient Boosting": [
+            39778.11583723343,
+            38028.98908308937,
+            37964.26022815544,
+            37964.26022815544,
+            37964.26022815544,
+            37954.47584719148,
+            37935.57282405614,
+            37935.57282405614,
+            37935.57282405614,
+            37935.57282405614,
+            37935.57282405614,
+            37918.69399832809,
+            37918.69399832809,
+            37918.69399832809,
+            37918.69399832809
+        ],
+        "Support Vector Regression": [
+            38643.91179487251,
+            37574.04044233508,
+            36300.93610164109,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711,
+            36258.02735599711
+        ],
+        "Artificial Neural Network": [
+            42755.99566907879,
+            42755.99566907879,
+            42755.99566907879,
+            42755.99566907879,
+            42755.99566907879,
+            42755.99566907879
+        ]
+    },
+    "limitations": [
+        "Small district-level dataset",
+        "No temporal or weather variables",
+        "Yield excluded from production predictors",
+        "ANN optimization uses a small validation set",
+        "Resource allocation is a simulation"
+    ],
+    "resource_optimization": {
+        "algorithm": "AIS Clonal Selection",
+        "population_size": 30,
+        "generations": 50,
+        "maximum_area_change_percentage": 20,
+        "total_original_area": 332205.249618,
+        "total_optimized_area": 332205.249618,
+        "original_production": 1087828.781096,
+        "simulated_optimized_production": 1215518.0655974161,
+        "simulated_improvement_percentage": 11.737994684491406,
+        "assumption": "Observed district yields remain constant",
+        "interpretation": "Retrospective simulation"
+    },
+    "generated_files": [
+        "ais_model.h5",
+        "ais_model.pkl",
+        "ais_config.yaml",
+        "ais_config.json",
+        "ais_results.csv",
+        "ais_accuracy_graph.png",
+        "ais_heatmap.png",
+        "ais_comparison.csv",
+        "ais_comparison_graph.png",
+        "ais_results_graph.png",
+        "ais_predictions.csv",
+        "ais_prediction_graph.png",
+        "ais_actual_vs_predicted_graph.png",
+        "ais_convergence.csv",
+        "ais_convergence_graph.png",
+        "ais_training_loss_graph.png",
+        "ais_residual_graph.png",
+        "ais_district_ranking.csv",
+        "ais_district_ranking_graph.png",
+        "ais_area_production_graph.png",
+        "ais_resource_optimization.csv",
+        "ais_resource_optimization_graph.png",
+        "ais_resource_convergence.csv",
+        "ais_resource_convergence_graph.png"
+    ]
+}
